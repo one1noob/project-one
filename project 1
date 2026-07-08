@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project</title>
+    <style> body { background-color: lightblue; } .highlight-box { background-color: yellow; } </style> </head>
+
+</head>
+<body><div>
+<header>
+<a href="">home</a> //  <a href="">website</a> // <a href="">sign in</a>// <a href="">log in</a>
+</header></div>
+
+<h1>Welcome to my portofolio AKA profile!</h1>
+<br><br> <strong>my portofolio:</strong>
+<table style="border-collapse; width: 100%">
+    <tr> <th style="border :1px solid; padding: 8px; text-align: left;">id</th>
+     <th style="border :1px solid; padding: 8px; text-align: left;">name</th> 
+     <th style="border :1px solid; padding: 8px; text-align: left;">age</th>
+<th style="border :1px solid; padding: 8px; text-align: left;">gender</th> 
+     <th style="border :1px solid; padding: 8px; text-align: left;"> email</th>
+    </tr>
+</table>
+<table> 
+    <tr> <td style="border :1px solid; padding: 8px; text-align: left;">0001 </td>
+    <td style="border :1px solid; padding: 8px; text-align: left;"> patricia </td>
+     <td style="border :1px solid; padding: 8px; text-align: left;">
+        29 </td>
+    <td style="border :1px solid; padding: 8px; text-align: left;"> hellop4tricia@gmail.com </td></tr>
+</table>
+<ul> <strong>my skills</strong>
+    <li> lua coding </li>
+    <li>python coding </li>
+    <li> video editing </li>
+    <li> html </li>
+    <li> css </li>
+
+
+</ul>
+<audio src="Lukrembo - Jay (freetousecom).MP3"></audio>
+
+
+</body>
+</html>
